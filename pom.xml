@@ -11,7 +11,7 @@
     <url>https://github.com/Opetushallitus/kouta-indeksoija</url>
     <connection>scm:git:git://github.com/Opetushallitus/kouta-indeksoija.git</connection>
     <developerConnection>scm:git:ssh://git@github.com/Opetushallitus/kouta-indeksoija.git</developerConnection>
-    <tag>cf8800f92d1fe001b8b464a4af948443d2894381</tag>
+    <tag>7e34efd5a8ce411b883efa84c2db33b6243a3182</tag>
   </scm>
   <build>
     <sourceDirectory>src</sourceDirectory>
@@ -113,7 +113,7 @@
       <dependency>
         <groupId>com.fasterxml.jackson.core</groupId>
         <artifactId>jackson-annotations</artifactId>
-        <version>2.18.3</version>
+        <version>2.18.12</version>
       </dependency>
       <dependency>
         <groupId>cheshire</groupId>
@@ -124,6 +124,16 @@
         <groupId>clojurewerkz</groupId>
         <artifactId>quartzite</artifactId>
         <version>2.2.0</version>
+        <exclusions>
+          <exclusion>
+            <artifactId>c3p0</artifactId>
+            <groupId>com.mchange</groupId>
+          </exclusion>
+          <exclusion>
+            <artifactId>mchange-commons-java</artifactId>
+            <groupId>com.mchange</groupId>
+          </exclusion>
+        </exclusions>
       </dependency>
       <dependency>
         <groupId>clj-http</groupId>
@@ -275,8 +285,23 @@
       </dependency>
       <dependency>
         <groupId>com.fasterxml.jackson.core</groupId>
+        <artifactId>jackson-core</artifactId>
+        <version>2.18.12</version>
+      </dependency>
+      <dependency>
+        <groupId>com.fasterxml.jackson.core</groupId>
         <artifactId>jackson-databind</artifactId>
-        <version>2.18.3</version>
+        <version>2.18.12</version>
+      </dependency>
+      <dependency>
+        <groupId>com.fasterxml.jackson.dataformat</groupId>
+        <artifactId>jackson-dataformat-cbor</artifactId>
+        <version>2.18.12</version>
+      </dependency>
+      <dependency>
+        <groupId>com.fasterxml.jackson.dataformat</groupId>
+        <artifactId>jackson-dataformat-smile</artifactId>
+        <version>2.18.12</version>
       </dependency>
       <dependency>
         <groupId>commons-fileupload</groupId>
@@ -301,7 +326,7 @@
       <dependency>
         <groupId>org.jsoup</groupId>
         <artifactId>jsoup</artifactId>
-        <version>1.19.1</version>
+        <version>1.24.1</version>
       </dependency>
       <dependency>
         <groupId>clj-commons</groupId>
@@ -317,6 +342,16 @@
         <groupId>prismatic</groupId>
         <artifactId>schema</artifactId>
         <version>1.2.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.github.java-json-tools</groupId>
+        <artifactId>json-schema-validator</artifactId>
+        <version>2.2.14</version>
+      </dependency>
+      <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>33.8.0-jre</version>
       </dependency>
       <dependency>
         <groupId>commons-codec</groupId>
@@ -336,47 +371,52 @@
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-codec-http2</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
       </dependency>
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-codec-http</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
       </dependency>
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-codec</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
       </dependency>
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-transport</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
       </dependency>
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-common</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
       </dependency>
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-buffer</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
       </dependency>
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-handler</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
       </dependency>
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-resolver</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
       </dependency>
       <dependency>
         <groupId>io.netty</groupId>
         <artifactId>netty-transport-native-unix-common</artifactId>
-        <version>4.1.124.Final</version>
+        <version>4.1.141.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>io.netty</groupId>
+        <artifactId>netty-transport-classes-epoll</artifactId>
+        <version>4.1.141.Final</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
