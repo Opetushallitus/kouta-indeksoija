@@ -11,7 +11,7 @@
     <url>https://github.com/Opetushallitus/kouta-indeksoija</url>
     <connection>scm:git:git://github.com/Opetushallitus/kouta-indeksoija.git</connection>
     <developerConnection>scm:git:ssh://git@github.com/Opetushallitus/kouta-indeksoija.git</developerConnection>
-    <tag>7e34efd5a8ce411b883efa84c2db33b6243a3182</tag>
+    <tag>7ff94b7d83df1cf1a27d8d9e719a4b4862b73015</tag>
   </scm>
   <build>
     <sourceDirectory>src</sourceDirectory>
@@ -282,6 +282,11 @@
         <groupId>clj-time</groupId>
         <artifactId>clj-time</artifactId>
         <version>0.15.2</version>
+      </dependency>
+      <dependency>
+        <groupId>joda-time</groupId>
+        <artifactId>joda-time</artifactId>
+        <version>2.10.5</version>
       </dependency>
       <dependency>
         <groupId>com.fasterxml.jackson.core</groupId>
