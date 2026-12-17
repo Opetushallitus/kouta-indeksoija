@@ -42,6 +42,8 @@ jobs:
         uses: ./.github/actions/prepare-clojure-env
 
       - name: Check confusing dependencies
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: ./tools/check_confusing_dependencies.sh
 
       - name: Build jar

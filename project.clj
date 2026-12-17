@@ -45,6 +45,7 @@
 
                          ; transitive deps
                          [clj-time "0.15.2"] ;Versioristiriita: [opiskelijavalinnat-utils/clj-log "0.3.2-SNAPSHOT"] vs [metosin/compojure-api "1.1.14"] vs [clojurewerkz/quartzite "2.2.0"]
+                         [joda-time "2.10.5"] ;Versioristiriita: [clj-time "0.15.2"] vs [com.github.java-json-tools/json-schema-validator "2.2.14"]
                          [com.fasterxml.jackson.core/jackson-core "2.18.12"]
                          [com.fasterxml.jackson.core/jackson-databind "2.18.12"]
                          [com.fasterxml.jackson.dataformat/jackson-dataformat-cbor "2.18.12"]
