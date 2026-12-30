@@ -1,10 +1,15 @@
 name: Kouta-indeksoija
 
 on:
+  # Change main to the repository's default branch. Keep push if CI should
+  # also run after merging; pull_request and merge_group cover pre-merge CI.
   workflow_dispatch:
   push:
+    branches: [master]
     paths-ignore:
-      - '**.md'
+      - "**.md"
+  pull_request:
+  merge_group:
 
 permissions:
   id-token: write
@@ -58,7 +63,7 @@ jobs:
           key: ${{ github.sha }}
 
   deploy:
-    needs: [ test, build ]
+    needs: [test, build]
     uses: Opetushallitus/.github/.github/workflows/push-scan-java-ecr.yml@5b292079aefb2b8baea7d3d8744e969bf18498e7 # main
     with:
       application: kouta-indeksoija
